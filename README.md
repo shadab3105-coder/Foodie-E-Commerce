@@ -23,7 +23,7 @@ Project Live at this link:-   https://shadab3105-coder.github.io/Foodie-E-Commer
 
 Few Screenshots here:-
 Full Overview:-
-<img width="1878" height="862" alt="image" src="https://github.com/user-attachments/assets/439a27f0-2513-4d1c-9f9b-991a9fbafa21" />
+<img width="1893" height="861" alt="image" src="https://github.com/user-attachments/assets/bc4c0bd5-b9ff-482d-a118-854db7ccfa71" />
 
 Cart Section:- 
 <img width="598" height="596" alt="image" src="https://github.com/user-attachments/assets/ccfc63d1-ca88-404a-ac7d-6f86d4d5bd72" />
