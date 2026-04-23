@@ -18,6 +18,8 @@ Foodie is a modern and responsive food ordering web application built using Reac
 - Tailwind CSS
 - Redux (for state management)
 
+Project Live at this link:-   https://shadab3105-coder.github.io/Foodie-E-Commerce/
+
 
 Few Screenshots here:-
 Full Overview:-
