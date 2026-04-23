@@ -23,10 +23,13 @@ Project Live at this link:-   https://shadab3105-coder.github.io/Foodie-E-Commer
 
 Few Screenshots here:-
 Full Overview:-
-<img width="1878" height="862" alt="image" src="https://github.com/user-attachments/assets/52bce33e-48eb-48de-801a-e90d96deb8ca" />
+<img width="1878" height="862" alt="image" src="https://github.com/user-attachments/assets/439a27f0-2513-4d1c-9f9b-991a9fbafa21" />
+
 Cart Section:- 
-<img width="1771" height="848" alt="image" src="https://github.com/user-attachments/assets/38edc6cc-2837-40d7-b425-4ac47e4638ec" />
+<img width="598" height="596" alt="image" src="https://github.com/user-attachments/assets/ccfc63d1-ca88-404a-ac7d-6f86d4d5bd72" />
+
 Address before Order Place:-
-<img width="452" height="316" alt="image" src="https://github.com/user-attachments/assets/76db307c-671e-42a1-8681-2f91e85f5be0" />
+<img width="452" height="316" alt="image" src="https://github.com/user-attachments/assets/93b1af18-6ba6-4a9a-8fbd-e73576d7be74" />
+
 
 
